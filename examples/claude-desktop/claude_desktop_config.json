@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "moonvy": {
+      "command": "npx",
+      "args": ["-y", "mcp-server-moonvy"],
+      "env": {
+        "MOONVY_TOKEN": "<your-token>"
+      }
+    }
+  }
+}
