@@ -1,6 +1,6 @@
 {
   "name": "mcp-server-moonvy",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "MCP server for Moonvy: read design layers, styles, tokens and export slices through the Model Context Protocol.",
   "keywords": [
     "design",
